@@ -1,0 +1,64 @@
+/* ------------ OLD ORIGINAL EXAM UI ------------ */
+
+.exam-container {
+  text-align: center;
+  padding: 40px;
+  background: #eef3ff;
+  height: 100vh;
+  position: relative;
+}
+
+.exam-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.exam-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.exam-card {
+  width: 200px;
+  padding: 20px;
+  background: #007bff;
+  color: white;
+  border-radius: 15px;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0px 5px 20px rgba(0, 0, 255, 0.3);
+  transition: 0.3s ease-in-out;
+}
+
+.exam-card:hover {
+  transform: translateY(-10px);
+  background: #0056d2;
+  box-shadow: 0px 12px 30px rgba(0, 0, 180, 0.4);
+}
+
+/* ------------ TEST RESULTS BUTTON (NEW) ------------ */
+
+.test-results-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #ff9800;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0px 4px 12px rgba(255, 152, 0, 0.35);
+  transition: 0.25s ease-in-out;
+}
+
+.test-results-btn:hover {
+  background: #e68900;
+  transform: translateY(-4px);
+}

@@ -1,0 +1,90 @@
+.syllabus-container {
+  padding: 40px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #e8efff, #dbe7ff);
+}
+
+.exam-heading {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 800;
+  color: #003087;
+  margin-bottom: 40px;
+}
+
+/* ----- GRID LAYOUT ----- */
+.syllabus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  padding: 10px 40px;
+}
+
+/* ----- CARD UI ----- */
+.syllabus-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0, 60, 190, 0.15);
+  transition: 0.3s ease-in-out;
+  border-left: 6px solid #0056d2;
+}
+
+.syllabus-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 60, 150, 0.25);
+}
+
+.syllabus-card h2 {
+  font-size: 24px;
+  color: #003087;
+  margin-bottom: 20px;
+}
+
+.syllabus-card ul {
+  text-align: left;
+  padding-left: 20px;
+}
+
+.syllabus-card ul li {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* ----- Links ----- */
+.btn-link,
+.yt-link {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #0056d2;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.btn-link:hover,
+.yt-link:hover {
+  color: #003087;
+  text-decoration: underline;
+}
+
+/* ----- Mock Button ----- */
+.mock-btn {
+  margin-top: 15px;
+  padding: 12px 18px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: bold;
+  width: 100%;
+  transition: 0.25s;
+}
+
+.mock-btn:hover {
+  background: #0056d2;
+  box-shadow: 0 6px 18px rgba(0, 80, 200, 0.3);
+}

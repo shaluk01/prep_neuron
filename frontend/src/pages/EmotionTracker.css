@@ -1,0 +1,8 @@
+.tracker-container{ padding:36px; background:#eef3ff; min-height:100vh; }
+.tracker-row{ display:flex; gap:20px; flex-wrap:wrap; justify-content:center; margin-top:16px; }
+.tracker-card{ background:white; border-radius:12px; padding:18px; width:320px; box-shadow:0 8px 30px rgba(0,0,0,0.08); text-align:center; }
+.big-number{ font-size:36px; font-weight:700; color:#003087; margin:8px 0; }
+.small{ color:#555; }
+input[type="number"]{ padding:8px 12px; width:120px; margin-right:8px; }
+button{ padding:8px 12px; background:#007bff; color:#fff; border:none; border-radius:8px; cursor:pointer; }
+button:hover{ background:#0056d2; }
